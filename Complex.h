@@ -1,4 +1,5 @@
 #pragma once
+#include <iostream>
 class Complex {
 private:
 	double re, im; //Cartesian canonical form
