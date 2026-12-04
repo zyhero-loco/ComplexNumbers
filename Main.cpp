@@ -1,9 +1,8 @@
-#include <algorithm>
-#include <assert.h>
 #include <cmath>
 #include <iostream>
 #include <vector>
 #include "Complex.h"
+#include "Constants.h"
 #include "UtilRand.h"
 using namespace std;
 
@@ -28,11 +27,10 @@ vector<T> g(vector<T>& vec1);
 
 int main()
 {
-	const double PI = 3.141592653589793;
 	const Complex i(0, 1); // Complex number i = 0 +1i
 	Complex z1, z2, z3;
 	Complex z4 = Complex(1, 2);
-	Complex Complex_number[] = { Complex(2,3),  Complex(-1,1), Complex(1,1),
+	Complex complex_number[] = { Complex(2,3),  Complex(-1,1), Complex(1,1),
 							  Complex(1,-1), Complex(1,0) };
 	Complex sum = 0.0;
 	double x1;
@@ -95,8 +93,8 @@ int main()
 
 	cout << "\n\nTesting Polar Arg Calculation";
 	assertx(arg(Complex(1., 0.)) == 0.0, __LINE__);
-	assertx(approx_value(arg(Complex(0, 1)), PI / 2.0), __LINE__);
-	assertx(approx_value(arg(Complex(-1, 0)), PI), __LINE__);
+	assertx(approx_value(arg(Complex(0, 1)), pi / 2.0), __LINE__);
+	assertx(approx_value(arg(Complex(-1, 0)), pi), __LINE__);
 
 	cout << "\n\nTesting Coordinate to Polar";
 	z8 = Complex{ .5, 4.0 };
@@ -115,11 +113,11 @@ int main()
 
 	cout << "\n\nTesting Chained Calculations";
 	// evaluate f(z), z = 2+3i, -1+i, 1+i, 1-i, 1+0i -- chaining
-	assertx(f(Complex_number[0]) == Complex(-25, -15), __LINE__);
-	assertx(f(Complex_number[1]) == Complex(-4, 12), __LINE__);
-	assertx(f(Complex_number[2]) == Complex(0, 0), __LINE__);
-	assertx(f(Complex_number[3]) == Complex(0, 0), __LINE__);
-	assertx(f(Complex_number[4]) == Complex(0, 0), __LINE__);
+	assertx(f(complex_number[0]) == Complex(-25, -15), __LINE__);
+	assertx(f(complex_number[1]) == Complex(-4, 12), __LINE__);
+	assertx(f(complex_number[2]) == Complex(0, 0), __LINE__);
+	assertx(f(complex_number[3]) == Complex(0, 0), __LINE__);
+	assertx(f(complex_number[4]) == Complex(0, 0), __LINE__);
 
 	// 10 TESTS BELOW
 
