@@ -1,2 +1,2 @@
 # ComplexNumbers
-This program creates test cases for a manually made complex class structure, including operator overloads and free functions
+This program creates test cases for a complex class structure, including operator overloads and free functions
